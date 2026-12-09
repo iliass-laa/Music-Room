@@ -1,0 +1,6 @@
+django
+djangorestframework
+channels
+daphne
+channels-redis
+psycopg[binary]

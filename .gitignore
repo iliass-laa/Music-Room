@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+mobile/node_modules/
+node_modules/
